@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "vorax",
+  "version": "${version}",
+  "name": "VØRAX",
+  "description": "VØRAX 7.2 Premium Client",
+  "authors": ["VØRAX"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.vorax.Vorax"] },
+  "mixins": [{ "config": "vorax.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.16.0", "fabric-api": "*", "minecraft": "~1.21" }
+}
